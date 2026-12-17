@@ -51,7 +51,7 @@ The web portal ([a0x13.doxx.net](https://a0x13.doxx.net)) provides full control 
 | Project | Description |
 |---------|-------------|
 | [DarkFlare](https://github.com/doxx/darkflare) | TCP-over-CDN firewall piercing tool |
-| [WireSlammer](https://github.com/doxx/wireslammer) | WireGuard over anything (TCP, CDN, WebSocket): coming soon |
+| [WireSlammer](https://github.com/doxx/wireslammer) | WireGuard over anything (TCP, CDN, WebSocket) |
 | [DevSocket](https://github.com/doxx/DevSocket) | Real-time mobile debug log streaming for iOS and Android |
 
 ---
